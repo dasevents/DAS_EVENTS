@@ -2,8 +2,8 @@ const GA_MEASUREMENT_ID = 'G-CKGD21LXS2';
 const GA_ADS_CONVERSION_ID = 'AW-17628468051';
 // Fill these in after creating the corresponding conversion actions in Google Ads.
 const GA_ADS_CONVERSION_LABELS = {
-  quoteRequest: '',
-  leadForm: '',
+  quoteRequest: 'zdPzCNXw0qsdENOm9NVB',
+  leadForm: 'zdPzCNXw0qsdENOm9NVB',
 };
 
 export function grantAnalyticsConsent() {
