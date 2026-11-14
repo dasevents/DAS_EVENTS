@@ -3,6 +3,7 @@ import { ArrowRight, Phone } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import Container from '../ui/container';
 import Button from '../ui/button';
+import { trackQuoteRequestClick } from '../../config/analytics';
 
 export default function CTA() {
   return (
@@ -34,6 +35,7 @@ export default function CTA() {
                   size="lg"
                   icon={ArrowRight}
                   iconPosition="right"
+                  onClick={trackQuoteRequestClick}
                   className="shadow-lg"
                 >
                   Get a Quote

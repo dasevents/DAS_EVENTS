@@ -6,6 +6,7 @@ import Container from '../ui/container';
 import ThemeToggle from '../ui/theme-toggle';
 import MobileNavbar from './mobile-navbar';
 import logo from '../../assets/main_logos/DAS-EVENT-logo.png';
+import { trackQuoteRequestClick } from '../../config/analytics';
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -131,6 +132,7 @@ export default function Navbar() {
               <ThemeToggle size="sm" />
               <Link
                 to="/contact"
+                onClick={trackQuoteRequestClick}
                 className="px-3.5 py-1.5 rounded-full text-sm font-medium text-white bg-primary shadow-md shadow-primary/20 hover:bg-primary-hover transition-all duration-200"
               >
                 Get a Quote

@@ -6,6 +6,7 @@ import Container from '../ui/container';
 import SectionHeader from '../ui/section-header';
 import Button from '../ui/button';
 import CountUp from '../ui/count-up';
+import { trackQuoteRequestClick } from '../../config/analytics';
 
 export default function WhyChooseSection() {
   return (
@@ -35,7 +36,7 @@ export default function WhyChooseSection() {
             </div>
             <div className="mt-8">
               <Link to="/contact">
-                <Button variant="primary" size="lg">
+                <Button variant="primary" size="lg" onClick={trackQuoteRequestClick}>
                   Get a Quote <ArrowRight size={16} />
                 </Button>
               </Link>

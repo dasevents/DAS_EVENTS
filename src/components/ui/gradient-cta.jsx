@@ -2,6 +2,7 @@ import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import Container from './container';
 import Button from './button';
+import { trackQuoteRequestClick } from '../../config/analytics';
 
 export default function GradientCTA({
   title,
@@ -29,7 +30,12 @@ export default function GradientCTA({
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link to={primaryLink}>
-                <Button variant="ghost" size="lg" className="text-white bg-white/10 hover:bg-white/20 border border-white/30">
+                <Button
+                  variant="ghost"
+                  size="lg"
+                  onClick={primaryLabel === 'Get a Quote' ? trackQuoteRequestClick : undefined}
+                  className="text-white bg-white/10 hover:bg-white/20 border border-white/30"
+                >
                   {primaryLabel} <ArrowRight size={16} />
                 </Button>
               </Link>

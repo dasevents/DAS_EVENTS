@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef, useCallback, useMemo } from 'react';
 import { useFormValidation } from './useFormValidation';
 import { fetchChallenge, submitContactForm } from '../api/contact';
+import { trackLeadFormCompletion } from '../config/analytics';
 
 const isDev = import.meta.env.DEV;
 
@@ -129,6 +130,7 @@ export function useContactForm() {
 
     try {
       await submitContactForm({ ...formData, altcha: altchaPayload });
+      trackLeadFormCompletion();
       setSubmitted(true);
     } catch (err) {
       setSubmitted(false);

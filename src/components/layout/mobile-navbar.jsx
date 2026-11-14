@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { X, ChevronDown } from 'lucide-react';
 import { navLinks } from '../../data/navbar';
 import Button from '../ui/button';
+import { trackQuoteRequestClick } from '../../config/analytics';
 
 export default function MobileNavbar({ open, onClose }) {
   const location = useLocation();
@@ -120,7 +121,16 @@ export default function MobileNavbar({ open, onClose }) {
         </nav>
 
         <div className="absolute bottom-0 left-0 right-0 p-5 border-t border-border">
-          <Button size="sm" fullWidth onClick={onClose}>Get a Quote</Button>
+          <Button
+            size="sm"
+            fullWidth
+            onClick={() => {
+              trackQuoteRequestClick();
+              onClose();
+            }}
+          >
+            Get a Quote
+          </Button>
         </div>
       </div>
     </>
