@@ -213,7 +213,62 @@ export default function BlogDetail() {
                     >
                       {block.items.map((item, itemIndex) => (
                         <li key={`${i}-${itemIndex}`} className="leading-relaxed">
-                          {item}
+                          {typeof item === 'object' && item !== null ? (
+                            <>
+                              <strong className="font-semibold text-text-main">
+                                {item.title}
+                              </strong>
+                                  {item.description ? ': ' : ''}
+                                  {Array.isArray(item.description) ? (
+                                    item.description.map((part, partIndex) => {
+                                      if (part.type === 'text') {
+                                        return (
+                                          <Fragment key={partIndex}>{part.text}</Fragment>
+                                        );
+                                      }
+                                      if (part.type === 'bold') {
+                                        return (
+                                          <strong key={partIndex} className="font-semibold">
+                                            {part.text}
+                                          </strong>
+                                        );
+                                      }
+                                      if (part.type === 'italic') {
+                                        return (
+                                          <em key={partIndex} className="italic">
+                                            {part.text}
+                                          </em>
+                                        );
+                                      }
+                                      if (part.type === 'link') {
+                                        if (part.href?.startsWith('/')) {
+                                          return (
+                                            <Link
+                                              key={partIndex}
+                                              to={part.href}
+                                              className="text-primary"
+                                            >
+                                              {part.text}
+                                            </Link>
+                                          );
+                                        }
+                                        return (
+                                          <a
+                                            key={partIndex}
+                                            href={part.href}
+                                            target={part.newTab ? '_blank' : undefined}
+                                            rel={part.newTab ? 'noopener noreferrer' : undefined}
+                                            className="text-primary"
+                                          >
+                                            {part.text}
+                                          </a>
+                                        );
+                                      }
+                                      return null;
+                                    })
+                                  ) : item.description}
+                            </>
+                          ) : item}
                         </li>
                       ))}
                     </ul>

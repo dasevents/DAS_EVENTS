@@ -1,6 +1,248 @@
-import { blog_best_wedding_venues, need_for_event_management_company, event_management_budget_tips, creative_company_event_ideas_employee_engagement } from '../assets/images/index.js';
+import { blog_best_wedding_venues, need_for_event_management_company, event_management_budget_tips, creative_company_event_ideas_employee_engagement, christmas_meets_shaadi_festive_wedding_decor_and_style_ideas } from '../assets/images/index.js';
 
 export const blogPosts = [
+  {
+    id: 'christmas-meets-shaadi-festive-wedding-decor-and-style-ideas',
+    title: 'Christmas Meets Shaadi: How to Add Festive Sparkle to Your December Wedding.',
+    excerpt: 'Discover practical ideas for a festive December wedding, from Christmas-inspired themes and winter décor to bridal style, guest comfort, and venue planning.',
+    seo: {
+      title: 'Christmas Meets Shaadi: Festive Wedding Decor and Style Ideas',
+      description: 'Add festive sparkle to your December wedding with theme ideas, stage decor, bridal looks, and cozy comfort tips for a Christmas-meets-shaadi celebration.',
+    },
+    category: 'Corporate Events',
+    author: 'DAS Events Team',
+    date: '2026-11-29',
+    readTime: '7 min read',
+    image: christmas_meets_shaadi_festive_wedding_decor_and_style_ideas,
+    tags: ['wedding stage decoration', 'wedding decoration idea', 'december bride', 'december wedding', 'winter wedding theme', 'december wedding theme', 'december wedding ideas'],
+    content: [
+      {
+        type: 'rich-paragraph',
+        parts: [
+          {
+            type: 'text',
+            text: 'December brings a special charm to Indian weddings, with cool winter evenings, beautiful outdoor celebrations, and the warmth of family gatherings. The pleasant weather and festive atmosphere make it the perfect season for couples dreaming of a beautiful winter wedding. From traditional wedding rituals to elegant décor and grand celebrations, every detail makes the occasion memorable. With Das Events, choosing the ',
+          },
+          {
+            type: 'link',
+            text: 'best wedding planner in Bangalore',
+            href: '/',
+          },
+          {
+            type: 'text',
+            text: ' means turning your December wedding dreams into a beautiful reality through seamless',
+          },
+          {
+            type: 'link',
+            text: 'wedding planning and execution.',
+            href: '/social-events',
+          }
+        ],
+      },
+      {
+        type: 'heading',
+        text: 'Why December Is Made for Weddings',
+      },
+      {
+        type: 'rich-paragraph',
+        parts: [
+          {
+            type: 'text',
+            text: 'The weather is the first reason. After the monsoon and the heat, December brings cool evenings and soft golden light, which is kind to your makeup, your outfits, and your guests. Schools and offices slow down for the holidays, so relatives fly in and stay longer. Best of all, the festive mood is already everywhere. Choosing a winter wedding theme means working with the season instead of fighting it, and your ',
+          },
+          {
+            type: 'link',
+            text: 'wedding venue',
+            href: '/best-wedding-venues-bangalore',
+          },
+          {
+            type: 'text',
+            text: ', photos, and guests’ mood all benefit.',
+          }
+        ],
+      },
+      {
+        type: 'heading',
+        text: 'Pick a December Wedding Theme That Tells Your Story',
+      },
+      {
+        type: 'paragraph',
+        text: 'Your December wedding theme sets the tone for everything, from invitations to the last dance. Here are three directions couples love:',
+      },
+      {
+        type: 'list',
+        items: [
+          {
+            title: 'Winter Wonderland Shaadi',
+            description: 'Ivory, silver, and pearl, with white roses, baby’s breath, and twinkling lights. Add touches of gold so it still feels unmistakably Indian.',
+          },
+          {
+            title: 'Rustic Christmas Mehendi',
+            description: 'Deep red, bottle green and warm amber, with pine, dried oranges, cinnamon sticks and lanterns. It is cozy and perfect for an afternoon mehendi.',
+          },
+          {
+            title: 'Golden Hour Glam',
+            description: 'Champagne, blush and gold, with candlelight, mirror work and shimmering drapes for a sangeet that feels like a celebration.',
+          },
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Whichever December wedding theme you choose, stay consistent with two or three colours and repeat them in the florals, linens, stationery and favours. Restraint looks more luxurious than variety.',
+      },
+      {
+        type: 'heading',
+        text: 'Wedding Stage Decoration That Steals the Show',
+      },
+      {
+        type: 'paragraph',
+        text: 'The stage is where the family photos, the varmala, and half your memories will happen, so it deserves attention. For festive wedding stage decoration, try a backdrop of hanging fairy-light curtains with cascading white and red florals. Pillar candles, brass urns, and evergreen foliage add warmth. If your venue is outdoors, a canopy of fresh flowers and soft string lights can feel like a snow-kissed forest.',
+      },
+      {
+        type: 'rich-paragraph',
+        parts: [
+          {
+            type: 'text',
+            text: 'A good ',
+          },
+          {
+            type: 'link',
+            text: 'wedding stage decoration',
+            href: '/social-events/weddings',
+          },
+          {
+            type: 'text',
+            text: ' also thinks about the camera. Keep the backdrop textured but not too busy, so the couple stands out. Warm white lighting flatters skin tones far better than harsh white or bright coloured bulbs.',
+          }
+        ],
+      },
+      {
+        type: 'heading',
+        text: 'Wedding Decoration Ideas That Add Instant Festive Charm',
+      },
+      {
+        type: 'paragraph',
+        text: 'You do not need an unlimited budget to bring Christmas into your celebration. These small touches go a long way:',
+      },
+      {
+        type: 'list',
+        items: [
+          {
+            title: 'The entrance',
+            description: 'A welcome arch of greenery with red ribbons, gold baubles and a handwritten sign sets the mood the moment guests arrive.',
+          },
+          {
+            title: 'The pathway',
+            description: 'Lanterns, candles in glass jars and floral petals along the aisle make the walk to the mandap memorable.',
+          },
+          {
+            title: 'The tables',
+            description: 'Mini Christmas trees, pinecones and brass diyas make centrepieces that blend both cultures beautifully.',
+          },
+          {
+            title: 'The photo corner',
+            description: 'Here is a wedding decoration idea guests adore: a cozy corner with a wreath, shawls and a swing for candid pictures.',
+          },
+        ],
+      },
+      {
+        type: 'heading',
+        text: 'Dressing for the Season: Tips for the December Bride',
+      },
+      {
+        type: 'paragraph',
+        text: 'Every December bride has a wonderful advantage: rich fabrics and deep jewel tones feel right at home in the cold. Think velvet lehengas in wine, emerald, or midnight blue, heavy zari work, and statement kundan jewellery. A cape-style dupatta or an embroidered shawl keeps you warm without hiding your outfit.',
+      },
+      {
+        type: 'paragraph',
+        text: 'If you are a December bride planning an evening ceremony, carry a coordinated wrap and keep a pair of comfortable shoes ready for the reception. Grooms can pair velvet bandhgalas or sherwanis with a pocket square in the wedding colours. Matching the family’s outfits to your palette makes the group photos look polished, too.',
+      },
+      {
+        type: 'heading',
+        text: 'Keep Guests Warm and Well-Fed',
+      },
+      {
+        type: 'paragraph',
+        text: 'Comfort is the secret ingredient of a happy wedding. For outdoor events, arrange discreet heaters, blankets, and fire pits as a cosy lounge area. On the menu, hot chocolate, filter coffee, kahwa and spiced chai corners are always a hit, along with soups and warm desserts like carrot halwa and plum cake. Plum cake slices in small boxes also make lovely return favours.',
+      },
+      {
+        type: 'heading',
+        text: 'December Wedding Ideas for Photos You Will Treasure',
+      },
+      {
+        type: 'paragraph',
+        text: 'December gives photographers beautiful material. Early sunsets mean golden hour arrives sooner, so schedule couple portraits for late afternoon. Shoot the first look under fairy lights, capture the baraat with breath-misting winter air, and do a candlelit portrait session after dinner. Some of the most useful December wedding ideas are about timing: plan your ceremony around the light and your photos will do half the work for you.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Another of our favourite December wedding ideas is a “festive family portrait” with everyone in coordinated winter tones. It becomes an heirloom picture within a year.',
+      },
+      {
+        type: 'heading',
+        text: 'Planning Tips to Keep It Stress-Free',
+      },
+      {
+        type: 'list',
+        items: [
+          {
+            title: 'Book early',
+            description: [
+              { type: 'text', text: 'Venues, decorators, ' },
+              { type: 'link', text: 'hotel accommodations', href: '/services/hotel-booking' },
+              { type: 'text', text: ', and photographers fill up fast in peak season, so start at least six to eight months ahead.' },
+            ],
+          },
+          {
+            title: 'Have a weather backup',
+            description: 'Even in a dry season, plan for a cold snap, fog, or an unexpected shower.',
+          },
+          {
+            title: 'Check timings',
+            description: 'Evenings turn chilly quickly, so schedule key rituals while it is still comfortable.',
+          },
+          {
+            title: 'Hire people who have done it before',
+            description: [
+              { type: 'text', text: 'An ' },
+              { type: 'link', text: 'experienced wedding planner', href: '/social-events' },
+              { type: 'text', text: ' will know which December wedding ideas work in practice, not just on Pinterest.' },
+            ],
+          },
+        ],      
+      },      
+      {
+        type: 'heading',
+        text: 'Conclusion',
+      },
+      {
+        type: 'rich-paragraph',
+        parts: [
+          {
+            type: 'text',
+            text: 'When Christmas meets shaadi, you get the best of both worlds: the warmth of Indian traditions and the charm of the festive season. The cool December breeze, pleasant winter evenings, and joyful wedding celebrations make a December wedding truly special. A thoughtfully chosen winter wedding theme, a stunning stage, beautiful decorations, and a few cosy comforts can turn an ordinary celebration into an unforgettable experience. Whether you are planning an intimate ceremony or a grand celebration, choosing the ',
+          },
+          {
+            type: 'link',
+            text: 'best wedding planner in Bangalore',
+            href: '/social-events',
+          },
+          {
+            type: 'text',
+            text: ' can make all the difference. With expert wedding event management, ',
+          },
+          {
+            type: 'link',
+            text: 'DAS Events',
+            href: '/',
+          },
+          {
+            type: 'text',
+            text: ' brings every wedding vision to life, creating beautiful memories that last a lifetime.',
+          }
+        ],
+      },
+    ],
+  },
   {
     id: 'creative-company-event-ideas-employee-engagement',
     title: 'Beyond Meetings: Creative Company Event Ideas That Improve Employee Engagement',
@@ -543,7 +785,7 @@ export const blogPosts = [
     ],
   },
   {
-    id: 'best-wedding-venues-bangalore',
+    id: 'need-for-event-management-company',
     title: 'Save Time, Reduce Stress: Why You Need an Event Management Company?',
     excerpt: 'From planning and vendors to guest management and execution, discover how the event management company in Bangalore helps you celebrate without the stress.',
     seo: {
