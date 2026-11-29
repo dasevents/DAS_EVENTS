@@ -9,7 +9,7 @@ export const blogPosts = [
       title: 'Christmas Meets Shaadi: Festive Wedding Decor and Style Ideas',
       description: 'Add festive sparkle to your December wedding with theme ideas, stage decor, bridal looks, and cozy comfort tips for a Christmas-meets-shaadi celebration.',
     },
-    category: 'Corporate Events',
+    category: 'Social Events',
     author: 'DAS Events Team',
     date: '2026-11-29',
     readTime: '7 min read',
